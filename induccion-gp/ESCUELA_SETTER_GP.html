@@ -101,6 +101,7 @@ code{background:var(--grafito2);padding:1px 5px;border-radius:5px;font-size:13px
 <div class="quiz" data-q="m0"></div></section><section class="mod" id="m1" hidden><p class="eyebrow">Módulo 1</p><h2>Mentalidad y rechazo</h2>
 <div class="path"><span class="st">IA contesta</span><span class="st mine">Carlos toma lo transferido</span><span class="st">Agenda</span><span class="st">Recordatorios</span><span class="st">JP: diagnóstico 45 min</span></div>
 <div class="lbl"><b>1</b>Aprende</div>
+<div class="card" style="border-color:var(--volt)"><h3 style="margin-top:0">Antes de llamar</h3><ol><li><b>Sonríe</b> antes de llamar.</li><li>¿Estás con el ánimo bajo? <b>Salta</b> hasta entrar en la frecuencia correcta, y ahí sí llamas.</li><li><b>Nosotros ayudamos.</b> Tener buena actitud es nuestra obligación, y estar felices por ayudar es nuestra cultura.</li></ol></div>
 <p>Vendes la <b>cita</b>, no el servicio. Un «no» es información sobre ese doctor ese día, no sobre ti. Después de cada «no» registras el motivo en la hoja y sigues con el siguiente chat: nunca lo cargas al siguiente.</p>
 <ul><li>El objetivo de cada conversación es entender el problema real del doctor en una pregunta corta y agendar. Lo profundo pasa en el diagnóstico con JP.</li><li>Quien no calza se despide bien: el cierre amable también cuida la marca de JP.</li><li>Honestidad: si te preguntan si hablas con una persona o con una IA, respondes con la verdad.</li></ul>
 <div class="lbl"><b>2</b>Mira</div>
@@ -343,6 +344,7 @@ function g(k){try{return localStorage.getItem(KEY+k)}catch(e){return null}}
 function s(k,v){try{localStorage.setItem(KEY+k,v)}catch(e){}}
 var mods=[].slice.call(document.querySelectorAll('.mod')), navs=[].slice.call(document.querySelectorAll('.nv'));
 function mark(){navs.forEach(function(b){b.classList.toggle('done',g('ok:'+b.dataset.m)==='1')})}
+addEventListener('load',function(){setTimeout(function(){scrollTo(0,0)},0)});
 function show(id){mods.forEach(function(m){m.hidden=(m.id!==id)});navs.forEach(function(b){b.classList.toggle('on',b.dataset.m===id)});document.getElementById('side').classList.remove('open');scrollTo(0,0);try{history.replaceState(null,'','#'+id)}catch(e){}}
 navs.forEach(function(b){b.onclick=function(){show(b.dataset.m)}});
 document.getElementById('menu').onclick=function(){document.getElementById('side').classList.toggle('open')};

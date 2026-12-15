@@ -58,7 +58,7 @@ main{max-width:900px;margin:0 auto;padding:16px clamp(14px,4vw,28px) 70px}
 <details><summary class="muted" style="cursor:pointer">Rellenar los datos del lead (los mensajes se arman solos)</summary>
 <div class="fill"><input id="f-Nombre" placeholder="Nombre del doctor"><input id="f-procedimiento" placeholder="Procedimiento"><input id="f-día" placeholder="Día de la cita"><input id="f-hora" placeholder="Hora"><input id="f-día 1" placeholder="Día 1 (opción)"><input id="f-día 2" placeholder="Día 2 (opción)"><input id="f-link" placeholder="Link de Meet"></div></details>
 <p class="legal">Horarios legales (Ley 2300): lunes a viernes 7 a. m. a 7 p. m. · sábado 8 a. m. a 3 p. m. · domingos y festivos no · hora de Colombia · sin precio ni garantía con cifras.</p></div>
-<main><section class="tab" id="s1" hidden>
+<main><div class="card" id="antes" style="border-color:var(--volt)"><h3 style="margin-top:0">Antes de llamar</h3><ol><li><b>Sonríe</b> antes de llamar.</li><li>¿Estás con el ánimo bajo? <b>Salta</b> hasta entrar en la frecuencia correcta, y ahí sí llamas.</li><li><b>Nosotros ayudamos.</b> Tener buena actitud es nuestra obligación, y estar felices por ayudar es nuestra cultura.</li></ol></div><section class="tab" id="s1" hidden>
 <h2>Primer contacto de un chat transferido por la IA</h2>
 <p class="muted">Cuándo: la IA transfirió el chat a una persona. Primera respuesta humana: aproximadamente 1 hora como máximo (revisas el 315 cada hora), dentro del horario legal.</p>
 <ol class="st"><li>Abre el chat en WhatsApp Web del 315 y lee lo que ya respondió el lead.<span class="cap"><b>→ Cómo se hace:</b> [CAPTURA PENDIENTE: WhatsApp Web del 315: chat donde la IA transfirió a una persona (la IA dice «alguien de mi equipo te escribe»)]</span></li><li>¿Pidió hablar con JP, es cliente actual, tiene una queja o preguntó algo fuera de lo que sabe la IA? <b>Lo respondes tú.</b> Solo pasas a JP, el mismo día, lo que pida precio, contrato o lo que no sepas; a ese lead le escribes la frase de abajo.</li><li>Si pidió el diagnóstico: primero la frase de abajo y la pregunta 1.</li><li>No repreguntes lo que ya respondió. Una pregunta por mensaje, máximo 3 líneas, máximo dos emoji, de vos.</li><li>Los referidos los llama JP: no pasan por ti. Si llegó por palabra clave de un reel y no sabes el entregable: consúltalo con Juan Pablo antes de responder.</li></ol>
@@ -291,6 +291,7 @@ function render(){[].forEach.call(document.querySelectorAll('.t[data-raw]'),func
   s.textContent=t;});}
 [].forEach.call(document.querySelectorAll('.fill input'),function(i){i.oninput=render});
 var tabs=[].slice.call(document.querySelectorAll('.tab')),tbs=[].slice.call(document.querySelectorAll('.tb'));
+addEventListener('load',function(){setTimeout(function(){scrollTo(0,0)},0)});
 function show(id){tabs.forEach(function(t){t.hidden=t.id!==id});tbs.forEach(function(b){b.classList.toggle('on',b.dataset.t===id)});scrollTo(0,0);try{history.replaceState(null,'','#'+id)}catch(e){}}
 tbs.forEach(function(b){b.onclick=function(){show(b.dataset.t)}});
 var h=(location.hash||'').slice(1);show(document.getElementById(h)?h:'s1');
