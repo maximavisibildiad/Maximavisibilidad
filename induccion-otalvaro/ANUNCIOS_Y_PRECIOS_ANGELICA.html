@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Anuncios y precios · Angélica</title>
+<style>
+:root{--mo:#1B2A4A;--mo2:#13203a;--co:#2E75B6;--co-s:#E7F0F9;--su:#F2F5FA;--bl:#FFFFFF;--ink:#1c2433;--dim:#566074;--bd:#D3DBE8;
+--ok:#1B2A4A;--ok-bg:#E3EAF5;--no:#8E3B2B;--no-bg:#FBE9E5;--am:#FFF6E0;--am-b:#E0A92B;
+--tit:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;--txt:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--su);color:var(--ink);font:16px/1.55 var(--txt);overflow-wrap:anywhere}
+a{color:var(--co);font-weight:700}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--co);outline-offset:2px}
+h1,h2,h3{font-family:var(--tit);color:var(--mo);line-height:1.2;font-weight:800}
+mark.pc{background:var(--am);color:#6b4a00;border:1px dashed var(--am-b);border-radius:6px;padding:1px 6px;font-weight:700;font-style:normal}
+.chip{display:inline-block;font-size:13.5px;font-weight:700;line-height:1.2;text-decoration:none;background:var(--mo);color:#fff;border-radius:100px;padding:8px 14px;margin:3px 6px 3px 0}
+.chip.sec{background:var(--bl);color:var(--mo);border:2px solid var(--mo)}
+.tl{display:block;margin:8px 0;padding:8px 10px;font-size:14px;background:var(--bl);border:1px solid var(--bd);border-radius:10px}
+.tl .u{display:block;font-size:12.5px;color:var(--dim);margin-top:2px}
+.off{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--am);color:#6b4a00;border:1px solid var(--am-b);border-radius:100px;padding:3px 10px;margin-left:6px;vertical-align:middle}
+.aviso{border-left:5px solid var(--co);background:var(--co-s);border-radius:10px;padding:12px 14px;margin:12px 0}
+.aviso.pend{border-left-color:var(--am-b);background:var(--am)}
+.tw{overflow-x:auto;margin:10px 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px;background:var(--bl)}
+th,td{border:1px solid var(--bd);padding:8px 10px;text-align:left;vertical-align:top}
+th{background:var(--su);color:var(--mo);font-size:12.5px;text-transform:uppercase;letter-spacing:.05em}
+pre{background:var(--bl);border:1px solid var(--bd);border-left:5px solid var(--co);border-radius:10px;padding:40px 14px 12px;margin:10px 0;white-space:pre-wrap;font:15px/1.5 var(--txt);position:relative}
+pre .pt{position:absolute;top:10px;left:14px;right:90px;font-size:12px;font-weight:800;color:var(--dim);text-transform:uppercase;letter-spacing:.05em}
+code{background:var(--su);border-radius:5px;padding:0 5px;font-size:.92em}
+details{background:var(--bl);border:1px solid var(--bd);border-radius:14px;margin:10px 0}
+details>summary{cursor:pointer;list-style:none;padding:13px 16px;font-weight:800;color:var(--mo);min-height:48px;display:flex;align-items:center;gap:8px}
+details>summary::-webkit-details-marker{display:none}
+details>summary::before{content:"▸";color:var(--co);font-size:18px;transition:transform .15s}
+details[open]>summary::before{transform:rotate(90deg)}
+details>.in{padding:2px 16px 14px}
+ul,ol{padding-left:22px}li{margin:4px 0}
+.cp{position:absolute;top:6px;right:6px;font-size:12px;font-weight:700;background:var(--mo);color:#fff;border-radius:100px;padding:5px 11px}
+.mom{display:inline-block;font-size:12px;font-weight:800;background:var(--ok-bg);color:var(--mo);border:1px solid var(--mo);border-radius:100px;padding:3px 10px;margin:0 6px 4px 0}
+.mom.ant0{background:var(--su);color:var(--dim);border-color:var(--bd)}
+@media (max-width:640px){
+ body{font-size:16px}
+ .tabla-mov table,.tabla-mov thead,.tabla-mov tbody,.tabla-mov tr,.tabla-mov td,.tabla-mov th{display:block;width:100%}
+ .tabla-mov thead{display:none}
+ .tabla-mov tr{border:1px solid var(--bd);border-radius:12px;margin:8px 0;overflow:hidden}
+ .tabla-mov td{border:0;border-bottom:1px solid var(--su)}
+ .tabla-mov td:last-child{border-bottom:0}
+ .tabla-mov td::before{content:attr(data-l);display:block;font-size:11.5px;font-weight:800;color:var(--dim);text-transform:uppercase;letter-spacing:.05em}
+}
+
+.top{background:var(--mo);color:#fff;padding:18px 16px 16px}
+.top h1{color:#fff;font-size:26px}.top .sub{font-size:13px;opacity:.85;margin-bottom:2px}
+main{max-width:920px;margin:0 auto;padding:12px 14px 48px}
+
+.ads{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0}
+.ads figure{margin:0;border:1px solid var(--bd);border-radius:10px;overflow:hidden;background:#000}
+.ads img{width:100%;display:block}
+.ads figcaption{background:#fff;font-size:12.5px;padding:5px 8px}
+table.pr{width:100%;border-collapse:collapse;margin:8px 0}
+table.pr td{border-bottom:1px solid var(--bd);padding:7px 6px;font-size:14.5px;vertical-align:top}
+table.pr td:first-child{font-weight:700;width:42%}
+@media(max-width:600px){.ads{grid-template-columns:repeat(2,1fr)}}
+</style></head><body>
+<header class="top"><div><p class="sub">Dr. Juan Diego Otálvaro · WIZART AESTHETIC S.A.S. · Cali</p><h1>Anuncios y precios</h1></div></header><main>
+<h2>Nuestros anuncios activos</h2>
+<p>Son 6: 3 de nariz (rinomodelación) y 3 de labios, en Cali. Todos llevan al WhatsApp 323. La persona suele llegar con «Hola, vi el caso de rinomodelación en Cali y quiero información» o «Hola, vi el caso de labios en Cali y quiero información».</p>
+<div class="ads"><figure><img src="img/anuncios/RINO281.jpg" alt="Rinomodelación" loading="lazy"><figcaption>Rinomodelación</figcaption></figure><figure><img src="img/anuncios/RINO637.jpg" alt="Rinomodelación" loading="lazy"><figcaption>Rinomodelación</figcaption></figure><figure><img src="img/anuncios/RINOJP.jpg" alt="Rinomodelación" loading="lazy"><figcaption>Rinomodelación</figcaption></figure><figure><img src="img/anuncios/LAB276.jpg" alt="Labios" loading="lazy"><figcaption>Labios</figcaption></figure><figure><img src="img/anuncios/LABAZUL.jpg" alt="Labios" loading="lazy"><figcaption>Labios</figcaption></figure><figure><img src="img/anuncios/LABROJO.jpg" alt="Labios" loading="lazy"><figcaption>Labios</figcaption></figure></div>
+<h2>Los demás anuncios del doctor</h2>
+<p>El doctor tiene otros anuncios corriendo con otra agencia (ojeras, surcos, labios, Sculptra, también en glúteos, perfil, depilación láser y consulta). Si alguien pregunta por un servicio que no es nariz ni labios, viene de esos anuncios: lo atiendes igual, con el flujo de ese servicio en la Escuela y en Respuestas rápidas.</p>
+<h2>Precios en Cali de lo que hoy tiene anuncios</h2>
+<h3>Nuestros anuncios</h3><table class="pr"><tr><td>Rinomodelación</td><td>$1.100.000 (retoque: $725.000)</td></tr><tr><td>Labios</td><td>$1.100.000 (retoque: $625.000)</td></tr></table>
+<h3>Los demás anuncios del doctor</h3><table class="pr"><tr><td>Ojeras</td><td>$1.100.000</td></tr><tr><td>Surcos</td><td>$1.100.000</td></tr><tr><td>Mentón</td><td>$1.100.000</td></tr><tr><td>Perfilamiento mandibular</td><td>$2.200.000</td></tr><tr><td>Sculptra</td><td>$2.200.000 (Sculptra + skinbooster: $2.800.000)</td></tr><tr><td>Frente, entrecejo y patas de gallina</td><td>$1.100.000</td></tr><tr><td>Depilación láser, paquete de 8 sesiones</td><td>1 zona $700.000 · 2 zonas $1.000.000 · 3 zonas $1.700.000 · 5 zonas $2.100.000 · todas las zonas $3.100.000</td></tr></table>
+<h3>Para todos</h3><ul><li>Valoración presencial: $100.000, que se abona al procedimiento (la de láser no se cobra).</li><li>La cita se separa con $100.000 y el resto se paga el día del procedimiento.</li></ul>
+<p>Los datos de la cuenta del abono no van en esta página: los tienes en el mensaje privado de Juan Pablo del 20-dic.</p>
+<p><a class="chip" href="ESCUELA_ANGELICA.html">Escuela</a><a class="chip" href="MI_TURNO_ANGELICA.html">Mi turno</a><a class="chip" href="GUIONES_ANGELICA.html">Guiones</a><a class="chip" href="RESPUESTAS_RAPIDAS_ANGELICA.html">Respuestas rápidas</a></p>
+</main>
+<script>
+function zTablas(raiz){[].forEach.call((raiz||document).querySelectorAll('.tw'),function(w){w.classList.add('tabla-mov');var t=w.querySelector('table');if(!t)return;var ths=[].map.call(t.querySelectorAll('thead th'),function(x){return x.textContent});[].forEach.call(t.querySelectorAll('tbody tr'),function(tr){[].forEach.call(tr.children,function(td,i){if(ths[i])td.setAttribute('data-l',ths[i])})})})}
+function zCopiar(raiz){[].forEach.call((raiz||document).querySelectorAll('pre'),function(p){if(p.querySelector('.cp'))return;var b=document.createElement('button');b.type='button';b.className='cp';b.textContent='Copiar';b.onclick=function(){var c=p.cloneNode(true);[].forEach.call(c.querySelectorAll('.cp,.pt'),function(x){x.remove()});var t=c.innerText.trim();try{navigator.clipboard.writeText(t).then(function(){b.textContent='Copiado';setTimeout(function(){b.textContent='Copiar'},1500)},function(){})}catch(e){}};p.appendChild(b)})}
+</script></body></html>
